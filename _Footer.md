@@ -1,0 +1,1 @@
+Global Game Success Analysis Wiki ｜ 研究期間 2021–2025 ｜ 資料擷取日 2026-11-25 ｜ [教學簡報](https://s12490047.github.io/HW1110) ｜ [程式碼](https://github.com/s12490047/HW1110)
